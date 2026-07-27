@@ -10,3 +10,8 @@ Now that Nextcloud is running, you can initialize the web dashboard by looking u
 
 <img width="456" height="141" alt="Screenshot_20260726_214643" src="https://github.com/user-attachments/assets/bca4863b-c94d-4c3f-b1a2-fb2c4339314b" />
 
+After putting the IP address in the browser, it should display a screen that'll allow you to create your administrator account:
+
+<img width="536" height="290" alt="Screenshot_20260726_215135" src="https://github.com/user-attachments/assets/56fbe56c-22e1-4c95-9712-585411b036aa" />
+
+
